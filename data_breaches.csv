@@ -1,0 +1,390 @@
+Entity,Year,Records,Organization Type,Method
+50 companies and government institutions,2022,6400000.0,various,poor security
+21st Century Oncology,2015,2200000.0,healthcare,hacked
+23andMe,2023,6900000.0,consumer genetics,credential stuffing
+500px,2020,14870304.0,social network,hacked
+Accendo Insurance Co.,2020,175350.0,healthcare,poor security
+Accenture,2007,,,
+Adobe Systems Incorporated,2013,152000000.0,tech,hacked
+Adobe Inc.,2019,7500000.0,tech,poor security
+ADT Inc.,2024,30800.0,security,accessing certain databases containing customer information
+Advocate Medical Group,2017,4000000.0,healthcare,lost / stolen media
+AerServ (subsidiary ofInMobi),2018,75000.0,advertising,hacked
+"Affinity Health Plan, Inc.",2013,344579.0,healthcare,lost / stolen media
+Airtel,2019,320000000.0,telecommunications,poor security
+Air Canada,2018,20000.0,transport,hacked
+Air India,2021,4500000.0,transport,hacked
+Amazon Japan G.K.,2019,,online,accidentally published
+TD Ameritrade,2005,200000.0,financial,lost / stolen media
+Ameriprise Financial,2005,260000.0,financial,stolenlaptop
+Ancestry.com,2021,300000.0,genealogy,poor security
+Animal Jam,2020,46000000.0,gaming,hacked
+"Ankle & Foot Center of Tampa Bay, Inc.",2021,156000.0,healthcare,hacked
+Anthem Inc.,2015,80000000.0,healthcare,hacked
+AOL,2004,92000000.0,web,inside job
+AOL,2006,20000000.0,web,"accidentally published, (sometimes referred to as a ""DataValdez"",[186][187][188]due to its size)"
+AOL,2014,2400000.0,web,hacked
+Apollo,2018,125000000.0,"tech, marketing",poor security
+AppleiCloud,2014,,"tech, cloud storage",
+"Apple, Inc./BlueToad",2021,12367232.0,"tech, retail",accidentally published
+Apple,2013,275000.0,tech,hacked
+Apple Health Medicaid,2021,91000.0,healthcare,poor security
+Ascension,2024,5599699.0,healthcare,hacked
+Ashley Madison,2015,32000000.0,dating,hacked
+AT&T,2008,113000.0,telecoms,lost / stolen computer
+AT&T,2010,114000.0,telecoms,hacked
+AT&T,2021,72000000.0,telecoms,unknown
+AT&T,2024,110000000.0,telecoms,hacked third party service
+Atraf,2021,,dating,hacked
+Auction.co.kr,2008,18000000.0,web,hacked
+Aura,2026,900000.0,digital identity protection,hacked (phishing of employee)
+Canvas,2026,,learning management system,hacked
+Australian Clinical Labs (Medlab Pathology),2022,223000.0,healthcare,ransomware attack
+Australian Red Cross Blood Service,2016,550000.0,non-profit,accidentally published
+Automatic Data Processing,2006,125000.0,financial,poor security
+"AvMed, Inc.",2009,1220000.0,healthcare,lost / stolen computer
+Bailey's Inc.,2015,250000.0,retail,hacked
+The Bank of New York Mellon,2008,12500000.0,financial,lost box of data tapes
+Bank of America,2005,1200000.0,financial,lost / stolen media
+Barnes & Noble,2012,63.0,retail,hacked
+Bell Canada,2017,1900000.0,telecoms,poor security
+Bell Canada,2018,100000.0,telecoms,hacked
+Bell Canada,2024,2200000.0,telecoms,data leak (12 nov. breachforums)
+Benesse,2014,35040000.0,educational services,hacked
+Betfair,2010,2300000.0,gambling,hacked
+Bethesda Game Studios,2011,200000.0,gaming,hacked
+Bethesda Game Studios,2018,,gaming,accidentally published
+Betsson Group,2020,,gambling,unknown
+Blank Media Games,2018,7633234.0,gaming,hacked
+Blizzard Entertainment,2012,14000000.0,gaming,hacked
+BlueCross BlueShield of Tennessee,2009,1023039.0,healthcare,lost / stolen media
+BMOandSimplii,2018,90000.0,financial,poor security
+Boeing,2006,382000.0,transport,Lost/Stolen Device
+British Airways,2018,500000.0,transport,hacked
+British Airways,2015,,transport,hacked
+Callaway Golf Company,2023,1114954.0,sports,hacked
+Canva,2019,140000000.0,web,hacked
+Capcom,2020,350000.0,gaming,hacked
+Capital One,2019,106000000.0,financial,unsecuredS3 bucket
+"CardSystems SolutionsInc.(MasterCard, Visa, Discover Financial Services and American Express)",2005,40000000.0,financial,hacked
+Cathay Pacific Airways,2018,9400000.0,transport,hacked
+CareFirst BlueCross Blue Shield - Maryland,2015,1100000.0,healthcare,hacked
+Central Coast Credit Union,2016,60000.0,financial,hacked
+Central Hudson Gas & Electric,2013,110000.0,energy,hacked
+Change Healthcare,2024,100000000.0,healthcare,hacked
+CheckFree Corporation,2009,5000000.0,financial,hacked
+CGI Group,2007,283000.0,,
+CheckPeople,2020,56000000.0,background check,unknown
+Chess.com,2023,800000.0,gaming,web scraping
+China Software Developer Network,2011,6000000.0,web,hacked
+"Chinese gaming websites (three: Duowan, 7K7K, 178.com)",2011,10000000.0,gaming,hacked
+ChoicePoint,2005,163000.0,data aggregator,intentionally selling data
+Citigroup,2005,3900000.0,financial,lost / stolen media
+Citigroup,2011,360083.0,financial,hacked
+Citigroup,2013,150000.0,financial,poor security
+Clearview AI,2020,,information technology,hacked
+Collection No. 1,2019,773000000.0,various,compilation of multiple data breaches
+Community Health Systems,2014,4500000.0,healthcare,hacked
+Compass Bank,2007,1000000.0,financial,inside job
+Countrywide Financial Corp,2008,2500000.0,financial,insider theft
+Cox Communications,2016,40000.0,telecoms,hacked
+"Crescent Health Inc.,Walgreens",2013,100000.0,"healthcare, pharmacy",lost / stolen computer
+Cutout.Pro,2024,19972829.0,web,hacked
+CVS,2015,,pharmacy,hacked
+CyberServe,2021,1107034.0,hosting provider,hacked
+D. A. Davidson & Co.,2007,192000.0,broker/dealer,hacked by Latvian hackers
+Dai Nippon Printing,2007,8637405.0,printing,inside job
+"Data Processors International(MasterCard, Visa, Discover Financial Services and American Express)",2008,8000000.0,financial,hacked
+DC Health Link,2023,56000.0,healthcare,misconfigured website
+Dedalus Biologie (a division ofDedalus Global[91]),2021,500000.0,healthcare,poor security
+Dell,2024,49000000.0,electronics,"brute force attack by a ""Dell partner"""
+Deloitte,2017,350.0,"consulting, accounting",poor security
+Desjardins,2019,9700000.0,financial,inside job
+Discord,2025,,social network,third-party customer support services hacked
+Diskunion,2022,701000.0,retail,hacked
+Disney,2024,1.0,entertainment,hacked with a trojan
+Domino's Pizza(France),2014,600000.0,restaurant,hacked
+DonorView[90][91],2023,948029.0,charity,poor security
+DoorDash,2019,4900000.0,web,hacked
+Dropbox,2012,68648009.0,web,hacked
+Drupal,2013,1000000.0,web,hacked
+DSW Inc.,2005,1400000.0,retail,hacked
+Dubsmash,2018,162000000.0,social network,hacked
+Dun & Bradstreet,2013,1000000.0,tech,hacked
+Duolingo,2023,2676696.0,educational services,web scraping
+"Earl Enterprises(Buca di Beppo,Earl of Sandwich,Planet Hollywood,Chicken Guy, Mixology, Tequila Taqueria)",2018,2000000.0,restaurant,hacked
+EasyJet,2019,9000000.0,transport,hacked
+eBay,2014,145000000.0,e-commerce,hacked
+Educational Credit Management Corporation,2010,3300000.0,"nonprofit, financial",lost / stolen media
+Eisenhower Medical Center,2011,514330.0,healthcare,lost / stolen computer
+Elance,2009,1.0,services,hacked
+ElasticSearch,2019,108000000.0,tech,poor security
+"Emergency Healthcare Physicians, Ltd.",2010,180111.0,healthcare,lost / stolen media
+Emory Healthcare,2012,315000.0,healthcare,poor security
+Epic GamesFortnite,2018,,gaming,vulnerability
+Epik,2021,15000000.0,web,hacked
+Ernst & Young,2006,234000.0,,
+Equifax,2017,143000000.0,"financial, credit reporting",poor security
+EssilorLuxottica,2021,77093812.0,"healthcare, retail",hacked
+Evernote,2013,50000000.0,web,hacked
+Evide data breach,2023,1000.0,computer services for charities,ransomware hacked
+Exactis,2018,340000000.0,data broker,poor security
+Excellus BlueCross BlueShield,2015,10000000.0,healthcare,hacked
+Experian,2020,23000000.0,finance,social engineering
+Experian-T-Mobile US,2015,15000000.0,telecoms,hacked
+EyeWire,2016,,tech,lost / stolen computer
+Facebook,2013,6000000.0,social network,accidentally published
+Facebook,2018,50000000.0,social network,poor security
+Facebook,2010,87000000.0,social network,data misuse
+Facebook,2019,540000000.0,social network,poor security
+Facebook,2019,1500000.0,social network,accidentally uploaded
+Facebook,2019,267000000.0,social network,poor security
+Facebook Marketplace,2023,200000.0,social network,unknown
+Fast Retailing,2019,461091.0,retail,hacked
+Fidelity National Information Services,2007,8500000.0,financial,inside job
+Fidelity National Financial,2023,1300000.0,financial,hacked by ALPHV
+Financial Business and Consumer Solutions (FBCS),2024,4250000.0,financial,ransomware attack
+First American Corporation,2019,885000000.0,financial,poor security
+FireEye,2020,,information security,hacked
+Friend Finder Network,2016,412214295.0,web,poor security / hacked
+Funimation,2016,2500000.0,web,hacked
+Formspring,2012,420000.0,web,accidentally published
+Game Freak,2024,2606.0,gaming,hacked (phishing)
+Gamigo[90][381],2012,8000000.0,web,hacked
+Gap Inc.,2007,800000.0,retail,lost / stolen computer
+Gawker,2010,1500000.0,web,hacked
+GE Money,2008,650000.0,financial,magnetic tape missing from anIron Mountain Incorporatedstorage facility
+Global Payments,2012,7000000.0,financial,hacked
+Gmail,2014,5000000.0,web,hacked
+Golfzon,2023,2210000.0,sports,ransomware/hacked
+Google Plus,2018,500000.0,social network,poor security
+goregrish.com,2021,300000.0,web,hacked
+Grozio Chirurgija,2017,25000.0,healthcare,hacked
+GS Caltex,2008,11100000.0,energy,discs found in trash
+Gyft,2016,,web,hacked
+Hannaford Brothers Supermarket Chain,2008,4200000.0,retail,hacked
+HauteLook,2018,28517244.0,e-commerce,hacked
+HCA Healthcare,2023,11270000.0,healthcare,hacked
+Health Net,2009,1500000.0,healthcare,lost / stolen media
+Health Net—IBM,2011,1900000.0,healthcare,lost / stolen media
+Heartland Payment Systems,2009,130000000.0,financial,hacked
+Hewlett Packard,2006,200000.0,"tech, retail",lost / stolen media
+Hilton Hotels,2014,363000.0,hotel/casino,hacked
+Home Depot,2014,56000000.0,retail,hacked
+Honda Canada,2011,283000.0,automotives,"""unusual traffic"""
+HWL Ebsworth,2023,,legal services,hacked by ALPHV
+Hyatt Hotels,2015,250.0,hotel/casino,hacked
+Iberdrola,2022,1300000.0,energy,poor security
+iiNet(TPG Telecom),2025,280000.0,telecommunications,compromised credentials
+IKEA,2022,95000.0,retail,accidentally published
+Infosys McCamish Systems,2023,57028.0,tech,hacked
+Insomniac Games,2023,1.0,gaming,hacked by Rhysida
+Instagram,2020,200000000.0,social network,poor security
+Ititan Hosting Solutions,2024,,hosting provider,hacked / poor security
+International Committee of the Red Cross,2022,515000.0,humanitarian,unknown
+Inuvik hospital,2016,6700.0,healthcare,inside job
+"Iranian banks (three:Saderat,Eghtesad Novin, andSaman)",2012,3000000.0,financial,hacked
+Japanet Takata,2004,510000.0,shopping,inside job
+JP Morgan Chase,2007,2600000.0,financial,lost / stolen media
+JP Morgan Chase,2014,76000000.0,financial,hacked
+Justdial,2019,100000000.0,local search,unprotected api
+Kadokawa Corporation,2024,1.0,web,ransomware hacking
+KDDI,2006,4000000.0,telecoms,hacked
+Kaiser Permanente,2024,13400000.0,healthcare,accidentally published
+Kido International,2025,,Private early-years education provider,cyberattack
+KitchenPal (iCuisto),2023,100000.0,web,hacked
+KM.RU,2016,1500000.0,web,hacked
+Koodo Mobile,2020,,mobile carrier,hacked
+Korea Credit Bureau,2014,20000000.0,"financial, credit bureau",inside job
+Kroll Background America,2013,1000000.0,tech,hacked
+KT Corporation,2012,8700000.0,telecoms,hacked
+LexisNexis,2014,1000000.0,tech,hacked
+"Landry's, Inc.",2015,500.0,restaurant,hacked
+LastPass,2015,,tech,hacked
+LastPass 2022 data breach,2022,,tech,poor security/hacked
+Latitude Financial,2023,14000000.0,financial,compromised credentials
+Les Éditions Protégez-vous,2020,380000.0,publisher (magazine),unknown
+LifeLabs[90][91],2019,15000000.0,healthcare,hacked
+Lincoln Medical & Mental Health Center,2010,130495.0,healthcare,lost / stolen media
+Line Yahoo,2023,520006.0,social media/web,cyber infection/unautorized access
+"LinkedIn,eHarmony,Last.fm",2012,8000000.0,web,accidentally published
+Living Social,2013,50000000.0,web,hacked
+Lyca Mobile,2023,16000000.0,telecommunications,hacked
+MacRumors.com,2014,860000.0,web,hacked
+Mandarin Oriental Hotels,2014,10.0,hotel/casino,hacked
+Manipulated Caiman,2023,40000000.0,financial,hacked
+Marriott International,2018,500000000.0,hotel/casino,hacked
+Marriott International,2020,5200000.0,hotel/casino,poor security/inside job
+MediaWorks New Zealand,2023,162710.0,media,hacked
+Massive American business hack,2012,160000000.0,financial,hacked
+Medibank & AHM,2022,9700000.0,healthcare,hacked
+Medical Informatics Engineering,2015,3900000.0,healthcare,hacked
+MediSecure,2024,12900000.0,healthcare,ransomware attack
+Memorial Healthcare System,2011,102153.0,healthcare,lost / stolen media
+MGM Resorts,2019,10600000.0,hotel/casino,hacked
+Michaels,2014,3000000.0,retail,hacked
+Microsoft,2019,250000000.0,tech,data exposed by misconfiguration
+Microsoft Exchange servers,2021,,software,zero-dayvulnerabilities
+Militarysingles.com,2012,163792.0,dating,accidentally published
+Mitsubishi Tokyo UFJ Bank,2006,960000.0,financial,intentionally lost
+MongoDB,2019,202000000.0,tech,poor security
+MongoDB,2019,275000000.0,tech,poor security
+Mossack Fonseca,2016,,,
+Mobile TeleSystems (MTS),2019,100000000.0,telecommunications,misconfiguration/poor security
+Monster.com,2007,1600000.0,web,hacked
+Morgan Stanley Smith Barney,2011,34000.0,financial,lost / stolen media
+Morinaga Confectionery,2022,1648922.0,food,ransomware hacked
+Mozilla,2014,76000.0,web,poor security
+MyHeritage,2018,92283889.0,genealogy,unknown
+Myspace,2016,360000000.0,social network,poor security/account recovery
+NASDAQ,2014,,financial,hacked
+National Public Data,2024,2900000000.0,data broker,hacked
+Natural Grocers,2015,93.0,retail,hacked
+"NEC Networks, LLC[90][91]",2021,1600000.0,healthcare,hacked
+Neiman Marcus,2014,1100000.0,retail,hacked
+Nemours Foundation,2011,1055489.0,healthcare,lost / stolen media
+Network Solutions,2009,573000.0,tech,hacked
+Newegg,2018,,e-commerce,maliciously injected Javascript
+New York City Health & Hospitals Corp.,2010,1700000.0,healthcare,lost / stolen media
+New York State Electric & Gas,2012,1800000.0,energy,inside job
+New York Taxis,2014,52000.0,transport,poor security
+NexonKorea Corp,2011,13200000.0,gaming,hacked
+NHS,2011,8630000.0,healthcare,lost / stolen media
+Nintendo(Club Nintendo),2013,240000.0,gaming,hacked
+Nintendo(Nintendo Account),2020,160000.0,gaming,hacked
+Nippon Television,2016,430000.0,media,hacked
+Now:Pensions,2020,30000.0,financial,rogue contractor
+NTT Business Solutions,2023,9000000.0,telecoms,hacked
+NTT Docomo,2023,5960000.0,telecoms,hacked
+Odido,2026,6500000.0,telecoms,hacked
+OGUsers,2022,529000.0,web,hacked
+Optus,2022,9800000.0,telecommunications,hacked
+Orbitz,2018,880000.0,web,hacked
+OVH,2013,,web,hacked
+PANDORA,2025,,jewelry,hacked third party service
+Pandora Papers,2021,,,
+Paradise Papers,2017,,,
+Patreon,2015,2300000.0,web,hacked
+PayPay,2020,20076016.0,QR code payment,"improper setting, hacked"
+Persol Carrier,2024,549195.0,outsourcing service,system deficiency
+Popsugar,2018,123857.0,media,hacked
+Premera,2015,11000000.0,healthcare,hacked
+Qantas,2025,5700000.0,transport,social engineeringof a third-party platform
+Quest Diagnostics,2019,11900000.0,clinical laboratory,poor security
+Quora,2018,100000000.0,question & answer,hacked
+Rakuten,2020,1381735.0,e-commerce,"improper setting, hacked"
+Rambler.ru,2012,98167935.0,web,hacked
+Razer,2020,100000.0,tech,misconfigured server
+RBSWorldpay,2008,1500000.0,financial,hacked
+Reddit,2018,,social network,employee account compromise
+Reddit,2021,,social network,hacked
+Restaurant Depot,2011,200000.0,retail,hacked by Russian hackers
+Roblox,2016,52458.0,gaming,exposed test server
+Roblox,2023,3943.0,gaming,unknown
+RockYou!,2009,32000000.0,"web, gaming",hacked
+Roku,2024,15363.0,tech,credential stuffing attack
+Roll20,2018,4000000.0,"web, gaming",hacked
+Roll20,2024,12000000.0,"web, gaming",compromised administrative account
+Rosen Hotels[90][91],2016,,hotel/casino,hacked
+Saks Fifth Avenue/Lord & Taylor,2018,,retail,hacked
+Scottrade,2015,4600000.0,financial,hacked
+Scribd,2013,500000.0,web,hacked
+"Seacoast Radiology, PA",2010,231400.0,healthcare,hacked
+Sega,2011,1290755.0,gaming,hacked
+Shadow PC,2023,533624.0,tech,social engineering
+ShopBack,2020,,e-commerce,hacked
+SingHealth,2018,1500000.0,healthcare,hacked
+Slack,2015,500000.0,tech,poor security
+SlickWraps,2020,377428.0,phone accessories,poor security
+Snapchat,2013,4700000.0,social network,hacked
+Snowflake,2024,,"tech, data storage",compromised credentials
+SolarWinds,2020,,network monitoring,hacked
+Sony Online Entertainment,2011,24600000.0,gaming,hacked
+Sony Pictures,2011,1000000.0,web,hacked by LulzSec
+Sony Pictures,2014,100.0,media,hacked
+SonyPlayStation Network,2011,77000000.0,gaming,hacked
+"South Shore Hospital, Massachusetts",2010,800000.0,healthcare,lost / stolen media
+Southern California Medical-Legal Consultants,2011,300000.0,healthcare,hacked
+Spartanburg Regional Healthcare System,2011,400000.0,healthcare,lost / stolen computer
+Spoutible,2024,207114.0,social network,misconfigured API
+Staples,2014,,retail,hacked
+Starbucks,2008,97000.0,restaurant,lost / stolen computer
+StarwoodincludingWestin Hotels & ResortsandSheraton Hotels and Resorts,2015,54.0,hotel/casino,hacked
+Steam,2011,35000000.0,gaming,hacked
+StockX,2019,6800000.0,e-commerce,hacked
+Stratfor,2011,,military,hacked
+Supervalu,2014,200.0,retail,hacked
+Sutter Medical Center,2011,4243434.0,healthcare,lost / stolen computer
+Taobao,2016,20000000.0,e-commerce,hacked
+TalkTalk,2015,,telecom,hacked
+Tangerine Telecom,2024,243462.0,telecom,compromised credentials
+Taringa!,2017,28722877.0,web,hacked
+Target Corporation,2013,110000000.0,retail,hacked
+TaxSlayer.com,2016,8800.0,web,hacked
+TD Ameritrade,2007,6300000.0,financial,hacked
+TD Bank,2012,260000.0,financial,hacked
+TerraCom & YourTel,2013,170000.0,telecoms,accidentally published
+Tesla,2023,75000.0,transport,inside job
+Tetrad,2020,120000000.0,market analysis,poor security
+Ticketfly(subsidiary ofEventbrite),2018,26151608.0,ticket distribution,hacked
+Ticketmaster,2018,40000.0,ticket distribution,maliciously modified Javascript
+Ticketmaster,2024,560000000.0,ticket distribution,hacked third party service
+Tic Hosting Solutions (known as Torchbyte),2023,46.0,hosting provider,misconfigured web server
+Tianya Club,2011,28000000.0,web,hacked
+TikTok,2020,42000000.0,social network,poor security
+TK /TJ Maxx,2007,94000000.0,retail,hacked
+"T-Mobile,Deutsche Telekom",2006,17000000.0,telecoms,lost / stolen media
+T-Mobile,2021,45000000.0,telecom,hacked
+T-Mobile,2023,37000000.0,telecom,hacked
+Tokopedia,2020,91000000.0,e-commerce,hacked
+Trello,2024,15111945.0,tech,misconfigured API
+"Triple-S Salud, Inc.",2010,398000.0,healthcare,lost / stolen media
+Truecaller,2019,299055000.0,telephone directory,unknown
+Trump Hotels,2014,8.0,hotel/casino,hacked
+Tumblr,2013,65469298.0,web,hacked
+Twilio,2022,,tech,voice phishing
+Twilio,2022,209.0,tech,SMS phishing
+Twilio,2024,33000000.0,tech,unsecured API
+Twitch,2015,,tech,hacked
+Twitch,2021,,tech,hacked/misconfiguration
+Twitter,2013,250000.0,social network,hacked
+Typeform,2018,,tech,poor security
+Uber,2014,50000.0,transport,poor security
+Uber,2017,57000000.0,transport,hacked
+Uber,2022,,transport,hacked
+Ubisoft,2013,,gaming,hacked
+Ubuntu,2013,2000000.0,tech,hacked
+"UCLA Medical Center, Santa Monica",2015,4500000.0,healthcare,hacked
+U-Haul,2023,67000.0,transport,stolen credentials
+MyFitnessPal[662][663],2018,150000000.0,consumer goods,hacked
+UPS,2014,51.0,logistics,hacked
+Vastaamo,2020,130000.0,healthcare,hacked
+Verifications.io(first leak),2019,809000000.0,online marketing,poor security
+Verifications.io(total leaks),2019,2000000000.0,online marketing,poor security
+Verizon Communications,2016,1500000.0,telecoms,hacked
+View Media,2020,38000000.0,online marketing,publicly accessible Amazon Web Services (AWS) server
+Virgin Media,2020,900000.0,telecoms,accidentally exposed
+Vodafone,2013,2000000.0,telecoms,inside job
+VTech,2015,5000000.0,retail,hacked
+Walmart,2015,1300000.0,retail,hacked
+Washington Post,2011,1270000.0,media,hacked
+Wattpad,2020,270000000.0,web,hacked
+Wawa (company),2020,30000000.0,retail,hacked
+Weebly,2016,43430316.0,web,hacked
+Wellnow Urgent Care,2023,,healthcare,ransomware hacked
+Wendy's,2015,,restaurant,hacked
+Westpac,2019,98000.0,financial,hacked
+WhatsApp,2025,3587788782.0,social network,web scraping
+Woodruff Arts Center,2019,,arts group,poor security
+WordPress,2018,,web services,vulnerabilities in plugins
+Writerspace.com,2011,62000.0,web,hacked
+Xat.com,2015,6054459.0,web,social engineering
+Yahoo,2013,3000000000.0,web,hacked
+Yahoo,2014,500000000.0,web,hacked
+Yahoo Japan,2013,22000000.0,"tech, web",hacked
+Yahoo! Voices,2012,450000.0,web,hacked
+YouTube,2020,4000000.0,social network,poor security
+Yum! Brands,2023,,restaurant,ransomware attack
+Zappos,2012,24000000.0,e-commerce,hacked
+Zynga,2019,173000000.0,social network,hacked
+ADT,2026,,security,hacked
